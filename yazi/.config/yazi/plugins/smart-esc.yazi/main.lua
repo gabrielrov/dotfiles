@@ -18,7 +18,7 @@ function M:entry()
 		return
 	end
 
-	ya.emit("quit", {})
+	ya.emit("quit", { no_cwd_file = true })
 end
 
 return M
